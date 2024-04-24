@@ -8,10 +8,10 @@ Do not fix the errors when you do feature task and it not depends for your featu
 When you do big or important task create documentation of it (add to README.md file).
 When card is closed as a result it should have (one of this variants):
 merged pull request
-# links
+links
 presentation
 short conclusion at the comments for this task.
-You mustn't close empty card.
+_You mustn't close empty card._
 
 # Desk
 When you choose task, add yourself at Assignees
@@ -30,12 +30,12 @@ When you create Pull Request you should add:
 reviewers - people who should check your code (better 3)
 assignees - yourself
 labels - your team
-image
+
 
 After you created Pull Request you should add:
 
 development - your card (issue)
-image
+
 
 How to review
 Click Add your review. image
@@ -44,12 +44,12 @@ Firstly you should pull this branch to your local repository and run project. To
 
 Commands to copy and run project:
 
-git checkout main 
-git pull
-git checkout branch_name
-run project
-Comment:
+* git checkout main 
+* git pull
+* git checkout branch_name
+* run project
 
+Comment:
 To comment some string of code, you should click +, add your comment and Start a Review. image
 Your comment with code will be on the main page of card, after commits. image
 Assigner can start discussion with you and when all resolved click Resolve conversation. image
