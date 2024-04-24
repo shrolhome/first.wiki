@@ -1,5 +1,5 @@
 # Git instruction
-Lera Kos edited this page on May 10, 2022 · [8 revisions](https://github.com/IT-Academy-Social-Projects-KRV/CMIYC/wiki/Git-instruction/_history)
+
 Naming of branches:
 feature_numberOfTask_ShortNameOfTask_DeveloperName
 bugfix_numberOfTask_ShortNameOfTask_DeveloperName
